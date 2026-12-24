@@ -1,0 +1,45 @@
+order_id,order_date,region,category,product,quantity,unit_price,discount_pct,customer_rating,payment_method
+ORD-1001,2026-07-02,South,Electronics,Wireless Mouse,3,850,5,4.5,UPI
+ORD-1002,2026-07-05, south ,electronics,USB-C Hub,2,1400,0,4.2,Card
+ORD-1003,2026-07-08,North,Home & Kitchen,Insulated Flask,5,650,10,4.8,UPI
+ORD-1004,2026-07-12,West,Stationery,Dot Grid Notebook,10,220,0,4.6,Cash
+ORD-1005,2026-07-15,East,Electronics,Bluetooth Speaker,1,2499,15,4.1,Card
+ORD-1006,2026-07-19,North,Apparel,Cotton Hoodie,2,1599,5,,UPI
+ORD-1007,2026-07-22,West,Electronics,Mechanical Keyboard,1,4200,10,4.9,Card
+ORD-1008,2026-07-25,South,Stationery,Gel Pen Set,8,180,0,4.3,UPI
+ORD-1008,2026-07-25,South,Stationery,Gel Pen Set,8,180,0,4.3,UPI
+ORD-1009,2026-08-01,East,Home & Kitchen,Ceramic Mug Set,4,520,5,4.4,NetBanking
+ORD-1010,2026-08-04,North,Electronics,Webcam HD,2,2100,0,3.9,Card
+ORD-1011,2026-08-09,South,Apparel,Running T-Shirt,3,799,10,4.5,UPI
+ORD-1012,2026-08-13,West,Home & Kitchen,French Press,2,1150,,4.7,Card
+ORD-1013,2026-08-17,East,Stationery,Desk Organizer,4,480,5,4.2,Cash
+ORD-1014,2026-08-21,NORTH,Electronics,Portable SSD 1TB,1,6499,5,4.9,Card
+ORD-1015,2026-08-26,South,Home & Kitchen,LED Desk Lamp,2,1299,0,4.6,UPI
+ORD-1016,2026-09-02,West,Apparel,Denim Jacket,1,2899,15,4.3,Card
+ORD-1017,2026-09-06,East,Electronics,Noise Cancel Earbuds,2,3200,10,4.7,UPI
+ORD-1018,2026-09-10,North,Stationery,Sticky Notes Pack,12,120,0,,Cash
+ORD-1019,2026-09-15,South,Electronics,Laptop Stand,3,1100,5,4.8,UPI
+ORD-1020,2026-09-19,West,Home & Kitchen,Air Fryer Mini,1,4800,10,4.6,NetBanking
+ORD-1021,2026-09-24,East,Apparel,Sports Cap,6,350,0,4.0,UPI
+ORD-1022,2026-09-28,North,Home & Kitchen,Stainless Kettle,2,1450,5,4.5,Card
+ORD-1023,2026-10-03,South,Apparel,Canvas Backpack,2,1850,10,4.7,UPI
+ORD-1024,2026-10-07,West,Electronics,Smart Watch Lite,1,5299,12,4.4,Card
+ORD-1025,2026-10-12,East,Stationery,Sketchbook A4,5,340,0,4.6,UPI
+ORD-1026,2026-10-16,North,Electronics,Power Bank 20000mAh,3,1650,5,4.5,UPI
+ORD-1027,2026-10-20,South,Home & Kitchen,Blender Bottle,4,450,0,4.2,Cash
+ORD-1028,2026-10-25,West,Stationery,Fountain Pen,2,950,5,4.8,Card
+ORD-1029,2026-10-29,East,Electronics,USB Microphone,1,3750,8,4.6,NetBanking
+ORD-1030,2026-11-02,South,Electronics,Wireless Mouse,5,850,5,4.5,UPI
+ORD-1031,2026-11-06,North,Apparel,Cotton Hoodie,3,1599,10,4.7,Card
+ORD-1032,2026-11-11,West,Home & Kitchen,Insulated Flask,4,650,0,4.8,UPI
+ORD-1033,2026-11-15,East,Electronics,Portable SSD 1TB,1,6499,5,5.0,Card
+ORD-1034,2026-11-20,South,Stationery,Desk Organizer,6,480,10,4.3,UPI
+ORD-1035,2026-11-25,North,Home & Kitchen,LED Desk Lamp,3,1299,0,4.7,NetBanking
+ORD-1036,2026-12-01,West,Electronics,Mechanical Keyboard,2,4200,8,4.9,Card
+ORD-1037,2026-12-05,East,Apparel,Denim Jacket,2,2899,10,4.4,UPI
+ORD-1038,2026-12-09,South,Electronics,Noise Cancel Earbuds,3,3200,12,4.8,Card
+ORD-1039,2026-12-14,North,Stationery,Gel Pen Set,10,180,0,4.4,Cash
+ORD-1040,2026-12-18,West,Home & Kitchen,Air Fryer Mini,2,4800,15,4.7,Card
+ORD-1041,2026-12-20,South,Electronics,Smart Watch Lite,2,5299,10,4.6,UPI
+ORD-1042,invalid-date,East,Electronics,USB-C Hub,1,1400,0,4.1,Card
+ORD-1043,2026-12-21,North,Apparel,Running T-Shirt,-1,799,0,4.0,UPI
